@@ -1,0 +1,21 @@
+.vendor-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.vendor-tabs button {
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.vendor-tabs button.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}

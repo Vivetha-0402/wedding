@@ -1,0 +1,12 @@
+.view-toggle button {
+  padding: 8px 16px;
+  margin-left: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.view-toggle button.active {
+  background: #007bff;
+  color: white;
+}
